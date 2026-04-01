@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Titles | StreamWave</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>StreamWave Entertainment</h1>
+    </div>
+    <nav aria-label="Primary navigation">
+      <ul class="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Browse movie categories</h2>
+      <p>Search the collection and discover new favorites by browsing our categories.</p>
+      <form class="search-form" aria-label="Search movies">
+        <label for="movie-search">Search for a movie:</label>
+        <input type="text" id="movie-search" name="movie-search" placeholder="Type a movie name" />
+        <button type="button" id="movie-search-button">Search</button>
+      </form>
+      <div class="table-wrapper">
+        <table id="category-table">
+          <caption>Movie categories and recommended titles</caption>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Title</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Action</td>
+              <td>Velocity Run</td>
+            </tr>
+            <tr>
+              <td>Drama</td>
+              <td>Midnight Letters</td>
+            </tr>
+            <tr>
+              <td>Comedy</td>
+              <td>Skyline Laughter</td>
+            </tr>
+            <tr>
+              <td>Sci-Fi</td>
+              <td>Nova Horizon</td>
+            </tr>
+            <tr>
+              <td>Family</td>
+              <td>Harbor Holiday</td>
+            </tr>
+            <tr>
+              <td>Thriller</td>
+              <td>Neon Chase</td>
+            </tr>
+            <tr>
+              <td>Documentary</td>
+              <td>Ocean Echoes</td>
+            </tr>
+            <tr>
+              <td>Animation</td>
+              <td>Starry Quest</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <p>StreamWave Entertainment</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

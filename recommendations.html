@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recommendations | StreamWave</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>StreamWave Entertainment</h1>
+    </div>
+    <nav aria-label="Primary navigation">
+      <ul class="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Get personalized recommendations</h2>
+      <form class="recommendation-form" action="#" method="get">
+        <fieldset>
+          <legend>Choose your favorite streaming genres</legend>
+          <div class="form-row">
+            <label for="preferred-genre">Preferred genre</label>
+            <select id="preferred-genre" name="preferred-genre">
+              <option value="action">Action</option>
+              <option value="drama">Drama</option>
+              <option value="comedy">Comedy</option>
+              <option value="sci-fi">Sci-Fi</option>
+              <option value="family">Family</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <span>What do you prefer?</span>
+            <label><input type="radio" name="type" value="movie" checked /> Movie</label>
+            <label><input type="radio" name="type" value="series" /> Series</label>
+          </div>
+
+          <div class="form-row">
+            <label for="watch-mood">Your mood</label>
+            <input type="text" id="watch-mood" name="watch-mood" placeholder="e.g. adventurous, cozy" />
+          </div>
+        </fieldset>
+        <button type="submit">Show recommendations</button>
+      </form>
+
+      <section class="recommendations-list" aria-label="Recommended streaming picks">
+        <h3>Top recommended titles</h3>
+        <ul>
+          <li><strong>Action:</strong> "Velocity Run"</li>
+          <li><strong>Drama:</strong> "Midnight Letters"</li>
+          <li><strong>Comedy:</strong> "Skyline Laughter"</li>
+          <li><strong>Sci-Fi:</strong> "Nova Horizon"</li>
+          <li><strong>Family:</strong> "Harbor Holiday"</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <p>StreamWave Entertainment</p>
+  </footer>
+</body>
+</html>
